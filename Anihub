@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoiler Warning</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #111;
+      color: white;
+    }.box {
+  text-align: center;
+  background: #222;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+  max-width: 400px;
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.yes {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.no {
+  background-color: #f44336;
+  color: white;
+}
+
+  </style>
+</head>
+<body><div class="box">
+  <h1>Spoiler Alert!</h1>
+  <h2>⚠️ At Your Own Risk ⚠️</h2>
+  <p>This site may contain spoilers. Continue only if you're okay with that.</p>
+  <button class="yes" onclick="enterSite()">Yes</button>
+  <button class="no" onclick="leaveSite()">No</button>
+</div><script>
+  function enterSite() {
+    window.location.href = "home.html"; // your homepage
+  }
+
+  function leaveSite() {
+    window.location.href = "https://www.google.com"; // kick out
+  }
+</script></body>
+</html>
